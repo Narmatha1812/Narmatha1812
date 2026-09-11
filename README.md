@@ -75,6 +75,54 @@ An AI-enabled smart search-and-rescue ground robot designed to assist rescue tea
 
 🔗 [View Project](https://github.com/Narmatha1812/Search_Rescue_robort)
 
+
+### 🌐 SmartBranch360 – Network Assurance
+
+A Cisco-based branch-office network designed with VLAN segmentation, DHCP, DNS, NAT, ACL-based guest isolation, and automated network configuration validation using Python.
+
+**Technologies:**
+
+- Cisco Packet Tracer
+- Cisco IOS
+- VLAN & Trunking
+- Inter-VLAN Routing
+- DHCP
+- DNS
+- NAT Overload (PAT)
+- Access Control Lists (ACL)
+- SSH
+- Python
+- YAML
+- Network Automation
+- Network Assurance
+
+**Key Features:**
+
+- 🔹 VLAN 10 – EMPLOYEE
+- 🔹 VLAN 20 – GUEST
+- 🔹 VLAN 30 – SERVER
+- 🔹 VLAN 99 – MANAGEMENT
+- 🔹 Router-on-a-Stick inter-VLAN routing
+- 🔹 DHCP configuration for multiple VLANs
+- 🔹 Guest network isolation using ACL
+- 🔹 DNS access for guest users
+- 🔹 NAT overload for Internet access
+- 🔹 SSH-based device management
+- 🔹 Python-based configuration validation
+- 🔹 Automated detection of VLAN, trunk, interface, DHCP, ACL and NAT faults
+- 🔹 Fault diagnosis with suggested fixes
+
+**Network Assurance Checker:**
+
+The Python checker validates the network configuration against the defined requirements and reports:
+
+`PASS` → Configuration is correct
+
+`FAIL` → Configuration mismatch detected
+
+It was tested by intentionally introducing configuration faults and verifying that the Python tool detected them.
+
+🔗 [View Project](https://github.com/Narmatha1812/SmartBranch360-Network-Assurance)
 ---
 
 ## 📡 Currently Learning
