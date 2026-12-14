@@ -14,7 +14,7 @@ I'm an Electronics and Communication Engineering student interested in building 
 - 🔌 Interested in Embedded Systems and IoT
 - 🌐 Exploring Computer Networking and 5G
 - 🤖 Interested in Robotics and Automation
-- 💻 Learning C, C++, and Python
+- 💻 Learning C, and Python
 - 🚀 Building practical hardware and software projects
 - 📚 Currently exploring Open5GS and 5G Core Networks
 
